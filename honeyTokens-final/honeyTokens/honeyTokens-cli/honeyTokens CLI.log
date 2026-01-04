@@ -1,0 +1,14 @@
+1764952749128:help
+1764952830891:exit
+1765380419955:generate Word --mail "marcoromanofinaa@gmail.com" --message "holaa uwu"
+1765383135145:generate webImage --mail "marcoromanofinaa@gmail.com" --message "uwu" --image owo.png
+1765400307917:help
+1765400387379:generate url --mail "marcoromanofinaa@gmail.com" --message "holaaa"
+1765401353095:generate qr --mail "marcoromanofinaa@gmail.com" --message "holaaa" --name"soyelqr"
+1765401360235:generate qr --mail "marcoromanofinaa@gmail.com" --message "holaaa" --name "soyelqr"
+1765401382563:generate qr --mail "marcoromanofinaa@gmail.com" --message "holaaa" --nameFile "soyElQR"
+1765401511117:generate webImage --mail "marcoromanofinaa@gmail.com" --message "soy webimage" --image prueba.png
+1765401778938:generate Word --mail "marcoromanofinaa@gmail.com" --message "soy word!"
+1765402445824:create Credentials --mail "marcoromanofinaa@gmail.com" --message
+1765402471172:create Credentials --mail "marcoromanofinaa@gmail.com" --message "soyCredentials" --nameFile "holaa"
+1765402931524:create Credentials --mail "marcoromanofinaa@gmail.com" --message "soyCredentials" --nameFile "holaaa"
